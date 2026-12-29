@@ -1,0 +1,34 @@
+@url = http://localhost:5000
+
+### Create Course
+# @name createCourse
+POST {{url}}/courses
+Content-Type: application/json
+
+{
+    "title": "Web Development",
+    "description": "Learn HTML and CSS",
+    "instructor": "Ahmed",
+    "price": 500,
+    "category": "Programming"
+}
+
+### Get All Courses
+GET {{url}}/courses
+
+### Get Course by ID
+GET {{url}}/courses/{{createCourse.response.body.$._id}}
+
+### Update Course
+PUT {{url}}/courses/{{createCourse.response.body.$._id}}
+Content-Type: application/json
+
+{
+    "price": 700
+}
+
+### Delete Course
+DELETE {{url}}/courses/{{createCourse.response.body.$._id}}
+
+### Get Remaining Courses
+GET {{url}}/courses

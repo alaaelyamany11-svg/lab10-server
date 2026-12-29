@@ -1,0 +1,10 @@
+*
+!app.js
+!server.js
+!routes/
+!routes/**
+!models/
+!models/**
+!package*.json
+**/.env*
+**/node_modules
